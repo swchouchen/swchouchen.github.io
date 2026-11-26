@@ -2,34 +2,6 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://swchouchen.github.io/es/talk/example-talk/</loc>
-    <lastmod>2030-06-01T13:00:00+00:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <xhtml:link
-                rel="alternate"
-                hreflang="en"
-                href="https://swchouchen.github.io/talk/example-talk/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="es"
-                href="https://swchouchen.github.io/es/talk/example-talk/"
-                />
-  </url><url>
-    <loc>https://swchouchen.github.io/es/event/</loc>
-    <lastmod>2030-06-01T13:00:00+00:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <xhtml:link
-                rel="alternate"
-                hreflang="en"
-                href="https://swchouchen.github.io/event/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="es"
-                href="https://swchouchen.github.io/es/event/"
-                />
-  </url><url>
     <loc>https://swchouchen.github.io/es/publication-type/2/</loc>
     <lastmod>2026-10-20T00:00:00+00:00</lastmod>
     <changefreq>weekly</changefreq>
@@ -640,6 +612,19 @@
                 rel="alternate"
                 hreflang="es"
                 href="https://swchouchen.github.io/es/misc/"
+                />
+  </url><url>
+    <loc>https://swchouchen.github.io/es/event/</loc>
+    <changefreq>weekly</changefreq>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://swchouchen.github.io/event/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="https://swchouchen.github.io/es/event/"
                 />
   </url><url>
     <loc>https://swchouchen.github.io/es/research/</loc>
